@@ -1,9 +1,1 @@
 Welcome to the tg wiki!
-
-Currently here is almost nothing interesting.
-
-[[TODO]]
-
-[[Running Telegram CLI as Daemon]]
-
-[[FAQ]]
